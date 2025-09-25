@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">Lista de Tarefas</string>
+    <string name="adicionar_tarefa">Adicionar Tarefa</string>
+    <string name="editar_tarefa">Editar Tarefa</string>
+    <string name="remover_tarefa">Remover Tarefa</string>
+    <string name="titulo_obrigatorio">O título é obrigatório!</string>
+    <string name="tarefa_adicionada">Tarefa adicionada!</string>
+    <string name="tarefa_atualizada">Tarefa atualizada!</string>
+    <string name="tarefa_removida">Tarefa removida!</string>
+    <string name="confirmar_remocao">Deseja realmente remover esta tarefa?</string>
+    <string name="cancelar">Cancelar</string>
+    <string name="salvar">Salvar</string>
+    <string name="remover">Remover</string>
+    <string name="adicionar">Adicionar</string>
+</resources>
